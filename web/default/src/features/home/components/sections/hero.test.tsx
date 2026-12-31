@@ -35,7 +35,7 @@ vi.mock('../hero-access-wizard', () => ({
   HeroAccessWizard: () => <div data-testid='hero-access-wizard' />,
 }))
 
-const DEMO_URL = 'https://www.youtube.com/watch?v=9PlYZl8BpE0&t=160s'
+const DEMO_URL = 'https://www.youtube.com/watch?v=W-I2TnYh-RY'
 
 describe('homepage hero demo video entry', () => {
   it('shows a timestamped demo video link for anonymous visitors', () => {
