@@ -43,7 +43,7 @@ This gives curious visitors a trust-building proof point while preserving the pr
 ## 5. Acceptance Criteria
 
 - `Watch demo` is visible in the homepage hero.
-- The link uses `https://www.youtube.com/watch?v=W-I2TnYh-RY`.
+- The link uses `https://www.youtube.com/watch?v=wq-3b0WDzro`.
 - The link opens in a new tab with safe `rel` attributes.
 - The button uses a familiar play icon and existing button styling.
 - All new user-visible strings exist in every frontend locale file currently present in the repo (`en`, `zh`).
@@ -68,6 +68,6 @@ This gives curious visitors a trust-building proof point while preserving the pr
 
 ## 8. Update 2027-01-01: re-recorded video
 
-The 12-minute live recording (`https://www.youtube.com/watch?v=9PlYZl8BpE0&t=160s`) is replaced by a 2 min 23 s narrated walkthrough (`https://www.youtube.com/watch?v=W-I2TnYh-RY`) that follows the same story: user home, Skill Marketplace, download and run a Skill, then the admin views. YouTube cannot swap the file behind an existing URL, so the link changes. The new cut is short enough to start from the beginning, so the `t=160s` offset is dropped. The README thumbnail is a frame of the new video.
+The 12-minute live recording (`https://www.youtube.com/watch?v=9PlYZl8BpE0&t=160s`) is replaced by a 2 min 23 s narrated walkthrough (`https://www.youtube.com/watch?v=wq-3b0WDzro`) that follows the same story: user home, Skill Marketplace, download and run a Skill, then the admin views. YouTube cannot swap the file behind an existing URL, so the link changes. The new cut is short enough to start from the beginning, so the `t=160s` offset is dropped. The README thumbnail is a frame of the new video.
 
 Recorded on a local instance (SQLite, test accounts, Skills from `cmd/seed-skills`). The Skill run is a real call routed to `claude-opus-4-8`; voices and music are from ElevenLabs.
