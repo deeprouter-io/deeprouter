@@ -65,3 +65,12 @@ Owner copy direction: "$2 USD 单买永久解锁 / 或 PLUS $19.9/月 全 6 skil
   catalog.
 - Focused and related regression tests passed; details recorded in
   `docs/test-results/dr87-paywall-upsell-ui.txt`.
+
+## Copy Update (2027-01-01)
+
+- The unlock modal's source copy is English; Chinese lives in `zh.json`, so the
+  modal follows the interface language. This supersedes the hard-coded Chinese
+  copy above.
+- PLUS is described as unlocking all 4 premium Skills. The seeded catalog has
+  8 Skills: 4 free and 4 with `required_plan=pro`. The earlier "6" was wrong.
+- The number is static copy. Update it when premium Skills are added or removed.

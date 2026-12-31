@@ -98,6 +98,12 @@ describe('SkillPaywallDialog', () => {
 
     expect(await screen.findByText('Unlock ROI Writer')).toBeInTheDocument()
     expect(screen.getByText('$19.9/mo')).toBeInTheDocument()
+    expect(
+      screen.getByText('All 4 premium Skills included')
+    ).toBeInTheDocument()
+    expect(screen.getByRole('dialog').textContent).not.toMatch(
+      /[\u4e00-\u9fff]/
+    )
 
     await waitFor(() => {
       expect(recordMarketplaceSkillEventMock).toHaveBeenCalledWith(
@@ -110,7 +116,7 @@ describe('SkillPaywallDialog', () => {
     })
 
     await userEvent.click(
-      screen.getByRole('button', { name: '$2 解锁本个 (永久)' })
+      screen.getByRole('button', { name: 'Unlock for $2 (permanent)' })
     )
 
     await waitFor(() => {
@@ -131,7 +137,9 @@ describe('SkillPaywallDialog', () => {
   it('routes PLUS CTA to pricing with paywall click attribution', async () => {
     renderDialog()
 
-    await userEvent.click(screen.getByRole('button', { name: '升级 PLUS' }))
+    await userEvent.click(
+      screen.getByRole('button', { name: 'Upgrade to PLUS' })
+    )
 
     expect(recordMarketplaceSkillEventMock).toHaveBeenCalledWith('roi-writer', {
       event_type: 'skill_detail_view',

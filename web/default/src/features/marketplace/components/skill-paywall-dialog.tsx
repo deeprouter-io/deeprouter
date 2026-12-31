@@ -105,9 +105,9 @@ export function SkillPaywallDialog(props: SkillPaywallDialogProps) {
 
   const compareRows = useMemo(
     () => [
-      t('永久拥有这 1 个 Skill'),
-      t('$2 几乎免费试，一次用顺就回本'),
-      t('后续下载和运行权限跟随账号保留'),
+      t('Keep this Skill forever'),
+      t('Almost free to try: one good result pays it back'),
+      t('Download and run access stays with your account'),
     ],
     [t]
   )
@@ -143,7 +143,7 @@ export function SkillPaywallDialog(props: SkillPaywallDialogProps) {
           </DialogTitle>
           <DialogDescription>
             {t(
-              '$2 USD 单买永久解锁，或升级 PLUS $19.9/mo 一次解锁全部 6 个 Skills。'
+              'Unlock this Skill forever for $2 USD, or upgrade to PLUS at $19.9/mo to unlock all 4 premium Skills.'
             )}
           </DialogDescription>
         </DialogHeader>
@@ -176,9 +176,11 @@ export function SkillPaywallDialog(props: SkillPaywallDialogProps) {
             <PaywallOption
               selected
               icon={<Sparkles className='size-5' aria-hidden='true' />}
-              title={t('$2 解锁本个')}
-              price={t('永久')}
-              description={t('几乎免费试，一辈子 ROI。适合只需要当前 Skill。')}
+              title={t('Unlock this Skill for $2')}
+              price={t('One-time payment')}
+              description={t(
+                'Pay once, use it for life. Best if you only need this Skill.'
+              )}
               bullets={compareRows}
               action={
                 <Button
@@ -190,7 +192,7 @@ export function SkillPaywallDialog(props: SkillPaywallDialogProps) {
                   <Sparkles data-icon='inline-start' />
                   {purchaseMutation.isPending
                     ? t('Unlocking...')
-                    : t('$2 解锁本个 (永久)')}
+                    : t('Unlock for $2 (permanent)')}
                 </Button>
               }
             />
@@ -198,11 +200,13 @@ export function SkillPaywallDialog(props: SkillPaywallDialogProps) {
               icon={<Gem className='size-5' aria-hidden='true' />}
               title={t('PLUS')}
               price={t('$19.9/mo')}
-              description={t('升级 PLUS，一次解锁全部 6 个 Skills。')}
+              description={t(
+                'Upgrade to PLUS and unlock all 4 premium Skills at once.'
+              )}
               bullets={[
-                t('全 6 Skill 可用'),
-                t('持续获得新增和升级体验'),
-                t('更适合每周都会使用多个工作流'),
+                t('All 4 premium Skills included'),
+                t('New Skills and upgrades as they arrive'),
+                t('Best if you use several workflows every week'),
               ]}
               action={
                 <Button
@@ -211,7 +215,7 @@ export function SkillPaywallDialog(props: SkillPaywallDialogProps) {
                   className='w-full'
                   onClick={handlePlus}
                 >
-                  {t('升级 PLUS')}
+                  {t('Upgrade to PLUS')}
                   <ArrowRight data-icon='inline-end' />
                 </Button>
               }

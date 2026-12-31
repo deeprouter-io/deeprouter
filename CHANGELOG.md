@@ -2,6 +2,11 @@
 
 DeepRouter gateway 变更记录。规则见 `AGENTS.md` Rule 10。
 
+## 2027-01-01
+
+- 修复 Skill 付费弹窗在英文界面显示中文、且 PLUS 数量写成 6 个的问题：源文案改为英文，中文移到 `zh.json`，数量改为实际的 4 个付费 Skills，并补回归断言（`web/default/src/features/marketplace/components/skill-paywall-dialog.tsx`, `web/default/src/features/marketplace/components/skill-paywall-dialog.test.tsx`, `web/default/src/i18n/locales/en.json`, `web/default/src/i18n/locales/zh.json`, `docs/tasks/dr87-paywall-upsell-ui-prd.md`）
+- 更新产品演示视频：首页 `Watch demo` 与 README 改为指向重新录制的 2 分 23 秒英文配音版（`https://www.youtube.com/watch?v=wq-3b0WDzro`），去掉原 `t=160s` 时间点，并替换 README 缩略图（`web/default/src/features/home/components/sections/hero.tsx`, `web/default/src/features/home/components/sections/hero.test.tsx`, `README.md`, `docs/images/deeprouter-youtube-demo.png`, `docs/tasks/homepage-demo-video-entry-prd.md`）
+
 ## 2026-07-08
 
 - 新增首页产品演示视频入口：Hero CTA 区域加入 `Watch demo` 次级按钮，跳转到 YouTube demo 02:40 时间点，并补任务 PRD、首页回归测试与中英文文案（`docs/tasks/homepage-demo-video-entry-prd.md`, `web/default/src/features/home/components/sections/hero.tsx`, `web/default/src/features/home/components/sections/hero.test.tsx`, `web/default/src/i18n/locales/`）

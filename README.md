@@ -12,9 +12,9 @@
 
 ## Product Demo
 
-[![DeepRouter product demo](docs/images/deeprouter-youtube-demo-0240.png)](https://www.youtube.com/watch?v=9PlYZl8BpE0&t=160s)
+[![DeepRouter product demo](docs/images/deeprouter-youtube-demo.png)](https://www.youtube.com/watch?v=wq-3b0WDzro)
 
-Watch the product walkthrough: [DeepRouter — Intelligent LLM Routing Platform with Skills Marketplace](https://www.youtube.com/watch?v=9PlYZl8BpE0&t=160s).
+Watch the product walkthrough: [DeepRouter: Intelligent LLM Routing Platform with Skills Marketplace](https://www.youtube.com/watch?v=wq-3b0WDzro).
 
 The demo shows how DeepRouter works as an intelligent LLM routing platform and OpenRouter alternative: one gateway for OpenAI, Anthropic, Gemini, DeepSeek, and other major providers, with model selection that balances cost, latency, performance, fallback handling, and operational visibility. It also introduces the Skills Marketplace direction, where developers can publish, discover, and monetize reusable AI skills that run on top of DeepRouter's routing layer.
 

@@ -71,7 +71,7 @@ const HERO_BENEFITS = [
   },
 ] as const
 
-const DEMO_VIDEO_URL = 'https://www.youtube.com/watch?v=9PlYZl8BpE0&t=160s'
+const DEMO_VIDEO_URL = 'https://www.youtube.com/watch?v=wq-3b0WDzro'
 
 interface HeroProps {
   className?: string
